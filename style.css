@@ -1,0 +1,29 @@
+body {
+  font-family: Arial;
+  text-align: center;
+}
+
+.game {
+  overflow: hidden;
+  max-width: 600px;
+  max-height: 450px;
+  margin: auto;
+  position: relative;
+}
+
+.background {
+  background: rgb(52,166,251);
+  table-layout: fixed;
+  border-spacing: 0;
+}
+
+.background td {
+  padding: 0;
+}
+
+.wall { background: white; }
+.lava { background: red; }
+
+.actor { position: absolute; }
+.player { background: black; }
+.coin { background: gold; }
